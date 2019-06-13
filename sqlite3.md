@@ -3,9 +3,9 @@
 ### issue 
 the white space before the commands should be removed for copy-paste test
 
-# Future Reference
+# Future Reading
 ## Query Optimization
 ### Reason
 sqlite are common database system on lightweight devices 
-### 
+### Reference
 [reading](https://www.sqlite.org/eqp.html)
