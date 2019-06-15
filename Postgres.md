@@ -1,5 +1,5 @@
 # Syntax
-## Day1-L1-M3-Cell3&4
+## Day1-L1-M3-Cell3&4 (if direct copy paste from curate)
 ### Err Msg
 dsa_ro-> \\\\d util_us_states
 Invalid command \. Try \? for help.
