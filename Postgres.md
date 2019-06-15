@@ -5,6 +5,7 @@ dsa_ro-> \\d util_us_states
 Invalid command \. Try \? for help.
 ### Solution
 dsa_ro-> \d util_us_states
+
                        Table "public.util_us_states"
       Column       |         Type          | Collation | Nullable | Default
 -------------------+-----------------------+-----------+----------+---------
