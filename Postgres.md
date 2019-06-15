@@ -1,7 +1,7 @@
 # Syntax
 ## Day1-L1-M3-Cell3&4
 ### Err Msg
-dsa_ro-> \\d util_us_states
+dsa_ro-> \\\\d util_us_states
 Invalid command \. Try \? for help.
 ### Solution
 dsa_ro-> \d util_us_states
