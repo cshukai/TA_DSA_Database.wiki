@@ -18,6 +18,7 @@ Connection info needed in SQLAlchemy format, example:
 ## connection:
 ### issue:
 This one liner worked eariler but not now
+
 sc724@jupyter-sc724:~/jupyter$ psql -U dsa_ro_user -h pgsql.dsa.lan
 psql: FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dsa_ro_user", SSLoff
 # Query Syntax
