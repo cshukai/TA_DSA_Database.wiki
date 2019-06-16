@@ -1,18 +1,16 @@
 
 
-# Jupyter Extension
-## Day1 PostgreSQLSolution Cell 1
-### Issue  
-Connection :  
+# Notebook Contents that Need Update
+## Day2-M2-L3-PythonPostgreSQLSolution-Cell2
+### Issue:  
+host url for database should be updated to the current one:
 
-The sql extension is already loaded. To reload it, use:
-  %reload_ext sql
-(psycopg2.OperationalError) FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dvdrental", SSL off
+`connection = psycopg2.connect(database = 'dsa_ro', 
+                              user = 'dsa_ro_user', 
+                              host = 'dbase',
+                              password = 'readonly')`
 
-(Background on this error at: http://sqlalche.me/e/e3q8)
-Connection info needed in SQLAlchemy format, example:
-               postgresql://username:password@hostname/dbname
-               or an existing connection: dict_keys([])
+ 
 
 
 
@@ -37,6 +35,21 @@ psql: FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", da
 Connection info needed in SQLAlchemy format, example:
                postgresql://username:password@hostname/dbname
                or an existing connection: dict_keys([])
+
+3. Day1 PostgreSQLSolution Cell 1
+
+Connection :  
+
+The sql extension is already loaded. To reload it, use:
+  %reload_ext sql
+(psycopg2.OperationalError) FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dvdrental", SSL off
+
+(Background on this error at: http://sqlalche.me/e/e3q8)
+Connection info needed in SQLAlchemy format, example:
+               postgresql://username:password@hostname/dbname
+               or an existing connection: dict_keys([])
+
+
 # Query Syntax
 ## Day1-L1-M3-Cell3&4 (if direct copy paste from curate)
 ### Err Msg
