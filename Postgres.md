@@ -1,7 +1,7 @@
 
 
 # Notebook Contents that Need Update
-## Day2-M2-L3-PythonPostgreSQLSolution-Cell2
+## Day2-M2-L3-PythonPostgreSQLSolution-Cell2 &6
 ### Issue:  
 host url for database should be updated to the current one:
 
