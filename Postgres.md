@@ -1,6 +1,6 @@
 # Jupyter Extension
-## Day1 PostgreSQLSolution
-### Issue 
+## Day1 PostgreSQLSolution Cell 1
+### Issue  
 Connection :  
 
 The sql extension is already loaded. To reload it, use:
