@@ -16,13 +16,27 @@ Connection info needed in SQLAlchemy format, example:
 
 
 
-# psql
+# psql & python interface
 ## connection:
 ### issue:
-This one liner worked eariler but not now
+1. This one liner worked eariler but not now
 
 sc724@jupyter-sc724:~/jupyter$ psql -U dsa_ro_user -h pgsql.dsa.lan
 psql: FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dsa_ro_user", SSLoff
+
+
+2.  Day2 JoinsPt1Solution
+
+%load_ext sql
+%sql postgres://dsa_ro_user:readonly@pgsql.dsa.lan/dvdrental
+%load_ext sql
+%sql postgres://dsa_ro_user:readonly@pgsql.dsa.lan/dvdrental
+(psycopg2.OperationalError) FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dvdrental", SSL off
+
+(Background on this error at: http://sqlalche.me/e/e3q8)
+Connection info needed in SQLAlchemy format, example:
+               postgresql://username:password@hostname/dbname
+               or an existing connection: dict_keys([])
 # Query Syntax
 ## Day1-L1-M3-Cell3&4 (if direct copy paste from curate)
 ### Err Msg
