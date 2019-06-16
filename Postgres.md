@@ -16,7 +16,8 @@ Connection info needed in SQLAlchemy format, example:
 
 
 ## Day 2 M3 L1 Cell2
-Issue:
+### Issue:
+
 %sql SELECT * FROM us_second_order_divisions LIMIT 0;
 
 Should it be 1 after limit instead of 0 for a snap view of data  ?
