@@ -10,6 +10,13 @@ host url for database should be updated to the current one:
                               host = 'dbase',
                               password = 'readonly')`
 
+### Solution :  
+
+`connection = psycopg2.connect(database = 'dsa_ro', 
+                              user = 'dsa_ro_user', 
+                              host = 'pgsql.dsa.lan',
+                              password = 'readonly')`
+
  
 
 
