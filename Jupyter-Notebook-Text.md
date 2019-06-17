@@ -222,3 +222,6 @@ Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/noteb
 ## Day 4 M3-L5-OrderedSetStatWindowFunctions (Under Ordered-Set Aggregate Functions)
 ### issue : same as above 
 
+## Day 5  CommonExt (under Geometric Types)
+### issue : same as above
+
