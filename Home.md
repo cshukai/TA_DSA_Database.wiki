@@ -1,1 +1,2 @@
-Welcome to the TA_DSA_Database wiki!
+Please refer to the list on side
+
