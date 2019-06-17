@@ -3,7 +3,7 @@
 ### Issue : 
 html block not processed by Jupyter notebook to be readable
 
-`<th>Argument Type</th>
+  <th>Argument Type</th>
 
   <th>Return Type</th>
 
@@ -209,4 +209,3 @@ html block not processed by Jupyter notebook to be readable
   <td>sample variance of the input values (square of the
   sample standard deviation)</td>
 </tr>
-`
