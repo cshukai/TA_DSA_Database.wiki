@@ -211,11 +211,6 @@ the following inline html block not processed by Jupyter notebook to be readable
 </tr>
 
 ### Solution:
-Jupyter can display the table after proper indention:
+Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/notebooks/DBSQL/Day3/labs/M3-L3-TypeI.ipynb) after proper indention:
 
-Function	Argument Type	Return Type	Description
-corr(Y, X)	double precision	double precision	correlation coefficient
-covar_pop(Y, X)	double precision	double precision	population covariance
-covar_samp(Y, X)	double precision	double precision	sample covariance
-regr_avgx(Y, X)	double precision	double precision	average of the independent variable (sum(X)/N)
-regr_avgy(Y, X)	double precision	double precisio
+
