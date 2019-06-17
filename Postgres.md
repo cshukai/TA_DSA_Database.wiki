@@ -1,6 +1,34 @@
+# Database Content 
 
+## Day3_Lab_Solutions Cell 5:
 
+### Issue: table doesn't exist
+
+`%%sql
+SELECT COUNT(*)
+FROM (
+    SELECT actor_id, COUNT(*)
+    FROM film_actor
+    GROUP BY actor_id
+    HAVING COUNT(*) > 35
+    ) as rent_counts;
+`
+
+* postgres://dsa_ro_user:***@pgsql.dsa.lan/dsa_ro
+(psycopg2.errors.UndefinedTable) relation "film_actor" does not exist
+LINE 4:     FROM film_actor
+                 ^
+
+[SQL: SELECT COUNT(*)
+FROM (
+    SELECT actor_id, COUNT(*)
+    FROM film_actor
+    GROUP BY actor_id
+    HAVING COUNT(*) > 35
+    ) as rent_counts;]
+(Background on this error at: http://sqlalche.me/e/f405)
 # Notebook Contents that Need Update
+
 ## Day2-M2-L3-PythonPostgreSQLSolution-Cell2,6,7
 ### Issue:  
 host url for database should be updated to the current one:
