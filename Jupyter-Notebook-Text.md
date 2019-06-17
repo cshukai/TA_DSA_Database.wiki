@@ -218,3 +218,7 @@ Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/noteb
 
 ## Day 4 M3-L4-WindowFunctions (Under  General-Purpose Window Functions)
 ### issue : same as above 
+
+## Day 4 M3-L5-OrderedSetStatWindowFunctions (Under Ordered-Set Aggregate Functions)
+### issue : same as above 
+
