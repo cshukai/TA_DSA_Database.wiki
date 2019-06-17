@@ -21,7 +21,7 @@ host url for database should be updated to the current one:
 
 
 
-#  DVDrental Database not accessible
+#  DVDrental  not accessible
 
 ## Day1 PostgreSQLSolution Cell 1 Day2 JoinsPt1Solution & StatsSolution   Day3_Lab_Solutions 
 
