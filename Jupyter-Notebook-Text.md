@@ -225,7 +225,7 @@ Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/noteb
 ## Day 5  CommonExt (under Geometric Types)
 ### issue : same as above
 
-# File Location:
+# File Path:
 ## Day5_Lab_Solutions Cell 2
 ### Err Msg
 
@@ -251,3 +251,8 @@ FileNotFoundError                         Traceback (most recent call last)
 
 FileNotFoundError: [Errno 2] No such file or directory: '../../../datasets/survey.db'
 
+### Solution : 
+
+use absolute path instead of relative path 
+
+"/dsa/data/all_datasets/survey.db*
