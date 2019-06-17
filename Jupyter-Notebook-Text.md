@@ -225,3 +225,29 @@ Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/noteb
 ## Day 5  CommonExt (under Geometric Types)
 ### issue : same as above
 
+# File Location:
+## Day5_Lab_Solutions Cell 2
+### Err Msg
+
+FileNotFoundError                         Traceback (most recent call last)
+<ipython-input-2-57364c8efdef> in <module>
+      1 from shutil import copy
+      2 
+----> 3 copy('../../../datasets/survey.db', './')
+
+/opt/conda/lib/python3.7/shutil.py in copy(src, dst, follow_symlinks)
+    243     if os.path.isdir(dst):
+    244         dst = os.path.join(dst, os.path.basename(src))
+--> 245     copyfile(src, dst, follow_symlinks=follow_symlinks)
+    246     copymode(src, dst, follow_symlinks=follow_symlinks)
+    247     return dst
+
+/opt/conda/lib/python3.7/shutil.py in copyfile(src, dst, follow_symlinks)
+    118         os.symlink(os.readlink(src), dst)
+    119     else:
+--> 120         with open(src, 'rb') as fsrc:
+    121             with open(dst, 'wb') as fdst:
+    122                 copyfileobj(fsrc, fdst)
+
+FileNotFoundError: [Errno 2] No such file or directory: '../../../datasets/survey.db'
+
