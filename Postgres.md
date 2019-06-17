@@ -27,6 +27,36 @@ FROM (
     HAVING COUNT(*) > 35
     ) as rent_counts;]
 (Background on this error at: http://sqlalche.me/e/f405)
+
+ ## Day3_Lab_Solutions Cell 6 :
+
+### Issue: 
+
+table 'rental ' doesn't exisit 
+
+%%sql
+
+
+`
+SELECT * FROM rental;
+
+SELECT COUNT(*)
+FROM rental
+INNER JOIN (
+        SELECT
+            SUM(return_date - rental_date) as rental_time,
+            MAX(return_date-rental_date), customer_id
+        , COUNT(*) as cnt
+        FROM rental 
+        GROUP BY customer_id 
+        HAVING SUM(return_date - rental_date) > '170 days'::interval
+    ) as top_renters
+USING (customer_id)
+;
+
+`
+
+
 # Notebook Contents that Need Update
 
 ## Day2-M2-L3-PythonPostgreSQLSolution-Cell2,6,7
