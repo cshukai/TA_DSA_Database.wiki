@@ -21,32 +21,11 @@ host url for database should be updated to the current one:
 
 
 
-# psql & python interface
-## connection:
-### issue:
-1. This one liner worked eariler but not now
+#  DVDrental Database not accessible
 
-sc724@jupyter-sc724:~/jupyter$ psql -U dsa_ro_user -h pgsql.dsa.lan
+## Day1 PostgreSQLSolution Cell 1 Day2 JoinsPt1Solution & StatsSolution   Day3_Lab_Solutions 
 
-psql: FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dsa_ro_user", SSLoff
-
-
-2.  Day2 JoinsPt1Solution & StatsSolution
-
-%load_ext sql
-%sql postgres://dsa_ro_user:readonly@pgsql.dsa.lan/dvdrental
-%load_ext sql
-%sql postgres://dsa_ro_user:readonly@pgsql.dsa.lan/dvdrental
-(psycopg2.OperationalError) FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dvdrental", SSL off
-
-(Background on this error at: http://sqlalche.me/e/e3q8)
-Connection info needed in SQLAlchemy format, example:
-               postgresql://username:password@hostname/dbname
-               or an existing connection: dict_keys([])
-
-3. Day1 PostgreSQLSolution Cell 1
-
-Connection :  
+### Err Msg
 
 The sql extension is already loaded. To reload it, use:
   %reload_ext sql
