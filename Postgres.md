@@ -34,7 +34,7 @@ FROM (
 
 table 'rental ' doesn't exisit 
 
-%%sql
+
 
 
 `
@@ -55,6 +55,15 @@ USING (customer_id)
 ;
 
 `
+
+
+* postgres://dsa_ro_user:***@pgsql.dsa.lan/dsa_ro
+(psycopg2.errors.UndefinedTable) relation "rental" does not exist
+LINE 1: SELECT * FROM rental;
+                      ^
+
+[SQL: SELECT * FROM rental;]
+(Background on this error at: http://sqlalche.me/e/f405)
 
 
 # Notebook Contents that Need Update
