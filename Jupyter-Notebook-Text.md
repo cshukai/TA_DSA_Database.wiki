@@ -213,6 +213,8 @@ the following inline html block not processed by Jupyter notebook to be readable
 ### Solution:
 Jupyter can display the [table](https://europa.dsa.missouri.edu/user/sc724/notebooks/DBSQL/Day3/labs/M3-L3-TypeI.ipynb) after proper indention:
 
-## Day 3 M3-L3-TypeII (Under ## Example : Survey Database (again))
+## Day 3 M3-L3-TypeII (Under Example : Survey Database (again))
 ### issue : same as above
 
+## Day 4 M3-L4-WindowFunctions (Under  General-Purpose Window Functions)
+### issue : same as above 
