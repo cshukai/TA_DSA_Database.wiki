@@ -27,10 +27,11 @@ host url for database should be updated to the current one:
 1. This one liner worked eariler but not now
 
 sc724@jupyter-sc724:~/jupyter$ psql -U dsa_ro_user -h pgsql.dsa.lan
+
 psql: FATAL:  no pg_hba.conf entry for host "172.17.5.9", user "dsa_ro_user", database "dsa_ro_user", SSLoff
 
 
-2.  Day2 JoinsPt1Solution
+2.  Day2 JoinsPt1Solution & StatsSolution
 
 %load_ext sql
 %sql postgres://dsa_ro_user:readonly@pgsql.dsa.lan/dvdrental
