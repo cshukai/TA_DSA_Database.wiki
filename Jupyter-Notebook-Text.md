@@ -209,3 +209,6 @@ html block not processed by Jupyter notebook to be readable
   <td>sample variance of the input values (square of the
   sample standard deviation)</td>
 </tr>
+
+### Solution:
+probably need to rewrite the whole block as <table> is  not supported by Jupyter based on the syntax described in [here](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
