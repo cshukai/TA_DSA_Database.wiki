@@ -36,6 +36,19 @@ Connection info needed in SQLAlchemy format, example:
                postgresql://username:password@hostname/dbname
                or an existing connection: dict_keys([])
 
+### A little diagnostic information
+
+Not sure if it is helpful for admin
+
+%%sql
+
+`SELECT datacl FROM pg_database WHERE datname='dvdrental' OR datname='dsa_ro';` 
+
+
+datname	datacl
+dvdrental	{scottgs=CTc/scottgs,=Tc/scottgs,dsa_ro_user=c/scottgs}
+dsa_ro	{postgres=CTc/postgres,=Tc/postgres,dsa_rw_user=CTc/postgres,dsa_ro_user=c/postgres}
+
 
 # Query Syntax
 ## Day1-L1-M3-Cell3&4 (if direct copy paste from curate)
